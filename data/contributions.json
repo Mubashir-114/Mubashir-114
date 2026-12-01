@@ -2,10 +2,10 @@
   "username": "Mubashir-114",
   "source": "github_graphql_contribution_calendar",
   "visibility": "contribution data available to the workflow token",
-  "generated_at": "2026-11-30T00:36:12Z",
+  "generated_at": "2026-12-01T08:38:51Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-11-30"
+    "start": "2025-12-01",
+    "end": "2026-12-01"
   },
   "total_contributions": 541,
   "active_days": 94,
@@ -25,10 +25,6 @@
     "count": 21
   },
   "monthly": [
-    {
-      "month": "2025-11",
-      "total": 0
-    },
     {
       "month": "2025-12",
       "total": 0
@@ -76,13 +72,13 @@
     {
       "month": "2026-11",
       "total": 24
+    },
+    {
+      "month": "2026-12",
+      "total": 0
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0
-    },
     {
       "date": "2025-12-01",
       "count": 0
@@ -1541,6 +1537,10 @@
     },
     {
       "date": "2026-11-30",
+      "count": 0
+    },
+    {
+      "date": "2026-12-01",
       "count": 0
     }
   ]
